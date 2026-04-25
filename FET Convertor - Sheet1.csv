@@ -1,0 +1,100 @@
+SDA,ArtsRotation,Visual Arts
+LBO,ArtsRotation,Drama
+EJE,ArtsRotation,Music
+SLO,DP-Block-A,11 Chemistry
+HAU,DP-Block-A,11 History
+NBO,DP-Block-A,11/12 French B
+BMC,DP-Block-A,11/12 Geography
+MST,DP-Block-A,12 ESS
+ALI,DP-Block-B,11 Biology
+SMU,DP-Block-B,11 EconA
+HAU,DP-Block-B,11 Global Politics
+LCO,DP-Block-B,12 English LL HL
+LBO,DP-Block-B,12 English LL SL
+SST,DP-Block-B,12 English Lit
+SBA,DP-Block-C,11 Math AA HL
+RMK,DP-Block-C,11 Math AA SL
+LBA,DP-Block-C,11 Math AI HL
+GAF,DP-Block-C,11 Math AI SL
+SLO,DP-Block-C,12 Chemistry
+SMU,DP-Block-C,12 EconB
+HAU,DP-Block-C,12 Global Politics
+LCO,DP-Block-D,11 English LL HL
+LBO,DP-Block-D,11 English LL SL
+SST,DP-Block-D,11 English Lit
+OBY,DP-Block-D,11/12 English B
+NBO,DP-Block-D,12 French Ab Init
+MLI,DP-Block-D,12 Mandarin Ab Init
+PDE,DP-Block-D,12 Spanish B
+MST,DP-Block-E,11 ESS
+RSM,DP-Block-E,11 Physics
+SBA,DP-Block-E,12 Math AA HL
+RMK,DP-Block-E,12 Math AA SL
+LBA,DP-Block-E,12 Math AI HL
+LFR,DP-Block-E,12 Math AI SL
+SMU,DP-Block-F,11 EconB
+LDE,DP-Block-F,11 Visual Arts
+TBU,DP-Block-F,11/12 Music
+KFO,DP-Block-F,11/12 Theatre
+ALI,DP-Block-F,12 Biology
+RSM,DP-Block-F,12 Physics
+MLI,DP-Block-G,11 Mandarin
+PDE,DP-Block-G,11 Spanish B
+OBY,DP-Block-G,11 Spanish Ab Init
+NBO,DP-Block-G,11/12 French A
+EPP,DP-Block-G,11/12 Spanish A
+SMU,DP-Block-G,12 Econ A
+HAU,DP-Block-G,12 History
+LDE,DP-Block-G,12 Visual Arts
+JLI,TOK+12G,11 TOK
+KFO,TOK+12G,11 TOK
+SBA,TOK+12G,11 TOK
+LFR,TOK+12G,11 TOK
+SMU,TOK+12G,12 Econ A
+HAU,TOK+12G,12 History
+LDE,TOK+12G,12 Visual Arts
+JLI,TOK+12B,11 TOK
+KFO,TOK+12B,11 TOK
+SBA,TOK+12B,11 TOK
+LFR,TOK+12B,11 TOK
+LCO,TOK+12B,12 English LL HL
+LBO,TOK+12B,12 English LL SL
+SST,TOK+12B,12 English Lit
+SBA,10Mathematics,10 Math Ext Acc
+KWT,10Mathematics,10 Math Ext
+LBA,10Mathematics,10 Math Std
+SLO,10ChemMusic&89Lang,10 Chemistry
+TBU,10ChemMusic&89Lang,10 Music
+OBY,10ChemMusic&89Lang,8/9 Spanish
+PDE,10ChemMusic&89Lang,8/9 Spanish
+EPP,10ChemMusic&89Lang,8-10 Spanish A
+MLI,10ChemMusic&89Lang,8/9 Mandarin
+EPP,10Lang,10 Spanish
+PDE,10Lang,10 Spanish
+MLI,10Lang,10 Mandarin
+ABL,10DesignDramaVA,10 Design
+KFO,10DesignDramaVA,10 Drama
+LDE,10DesignDramaVA,10 Visual Arts
+KFO,ArtsRotation,Drama
+LDE,ArtsRotation,Visual Arts
+SBA,TOK-11B,12 TOK
+KFO,TOK-11B,12 TOK
+ALI,TOK-11B,11 Biology
+SMU,TOK-11B,11 EconA
+HAU,TOK-11B,11 Global Politics
+KJE,Personal Project,10 Personal Project
+JPR,Personal Project,10 Personal Project
+SLO,DP-AB-Mix,11 Chemistry
+HAU,DP-AB-Mix,11 History
+NBO,DP-AB-Mix,11/12 French B
+BMC,DP-AB-Mix,11/12 Geography
+LCO,DP-AB-Mix,12 English LL HL
+LBO,DP-AB-Mix,12 English LL SL
+SST,DP-AB-Mix,12 English Lit
+ALI,10BioHist,10 Biology
+HAU,10BioHist,10 History
+RSM,10PhysicsESS,10 Physics
+MST,10PhysicsESS,10 ESS
+SMU,10EconGeo,10 Economics
+BMC,10EconGeo,10 Economics
+SNA,10EconGeo,10 Geography
